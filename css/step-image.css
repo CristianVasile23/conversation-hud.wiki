@@ -1,0 +1,19 @@
+.step-image a {
+  display: inline-block;
+  text-decoration: none;
+  max-width: 100%;
+}
+
+.step-image img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: filter 0.2s;
+}
+
+.step-image img:hover {
+  filter: brightness(0.85);
+}
